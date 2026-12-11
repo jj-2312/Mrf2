@@ -2200,7 +2200,7 @@ end },
                 { Key = "Cat_ESP_Visual", Text = "❏ ESP VISUAL", Stack = StackESPVisual },
                 { Key = "Cat_Aimbot_Force", Text = "❏ AIMBOT ", Stack = StackAimbotForce },
                 { Key = "Cat_Combat_Graphic", Text = "❏ OPTIMEZE VISUAL", Stack = StackCombatGraphic },
-              --  { Key = "Cat_SkinMod", Text = "❏ SKIN HACK", Stack = StackSkinMod },
+                { Key = "Cat_SkinMod", Text = "❏ SKIN HACK", Stack = StackSkinMod },
                 { Key = "Cat_ColorMod", Text = "❏ COLOR MOD", Stack = StackColorMod }
             }
         }
